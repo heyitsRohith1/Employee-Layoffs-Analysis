@@ -32,7 +32,7 @@ The analysis focuses first on identifying trends in layoffs by industry and comp
   - **Two-Sample Welch's t-test:** Comparing low-rate months (< 2.5%) against high-rate months (≥ 2.5%) confirms that average monthly U.S. layoffs nearly tripled from **3,704** to **11,094** (**t = 3.758, p = 0.0003**).
   - **Pearson Correlation Test:** The results show a statistically significant moderate positive correlation between Federal Funds rates and monthly layoffs (**r = 0.309, t = 2.851, p = 0.0056**), suggesting that higher interest rates were associated with increased layoffs. However, correlation does not establish causation.
  
-  - ## Limitations
+## Limitations
 * **Reporting Bias:** Public layoff trackers primarily capture tech and large publicly traded companies, potentially underrepresenting private firms and non-tech sectors.
 * **Confounding Macroeconomic Factors:** While Fed interest rates correlate with layoff spikes, other variables—such as pandemic over-hiring corrections, inflation, and AI-driven restructuring—also influenced workforce reductions.
 * **Lagged Effects:** Corporate layoffs often lag behind interest rate hikes by several months; future analysis could incorporate time-lagged regression models to measure delayed impacts.
