@@ -35,6 +35,11 @@ The analysis focuses first on identifying trends in layoffs by industry and comp
 - **Hardest-Hit U.S. Industries:** **Hardware** (100,762), **Other** (85,729, including Oracle), **Retail** (83,937), and **Consumer** (81,409) recorded the highest cumulative U.S. layoffs.
 - **Top Affected U.S. Companies:** **Amazon** (~60k), **Intel** (~43k), **Meta** (~36k), and **Microsoft** (~35k) led total reductions, with **Oracle** ranking 6th (~22k).
 
+## Limitations
+* **Reporting Bias:** Public layoff trackers primarily capture tech and large publicly traded companies, potentially underrepresenting private firms and non-tech sectors.
+* **Confounding Macroeconomic Factors:** While Fed interest rates correlate with layoff spikes, other variables—such as pandemic over-hiring corrections, inflation, and AI-driven restructuring—also influenced workforce reductions.
+* **Lagged Effects:** Corporate layoffs often lag behind interest rate hikes by several months; future analysis could incorporate time-lagged regression models to measure delayed impacts.
+
 ## Tools & Technologies Used
 - **Data Cleaning & Manipulation:** Python, Pandas, NumPy, Missingno
 - **Statistical Analysis:** SciPy (`scipy.stats`)
